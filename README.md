@@ -2,7 +2,11 @@
 
 [23-page analysis](proof.pdf) · [source](proof.md) · [figure](edge.pdf) · [audit notes](log.md)
 
-The question is (2) on page 3. In this conservative model a mode can grow exponentially from cycle to cycle even if the instantaneous restoring coefficient never changes sign. We obtain two bounds of the same order for the last unstable degree, with different constants. We do not know the sharp coefficient.
+**Updated question, 29 December.** See [the new point-process question and first moment theorem](edge-law.pdf) and [source](edge-law.md). This supersedes (2) of the original analysis, which remains here for the model, proofs and background. The new question asks about the joint distribution of counts at the sparse edge, including the last mode.
+
+[Addendum checks](edge_audit.py): with SymPy 1.14.0 and mpmath 1.3.0 run `python edge_audit.py`. The script checks the coefficient and transformation, rejects a sign error, compares against the radial ODE at 55 decimal digits and tests the void example. Numerical checks do not prove the proposed joint law. To build the addendum, substitute edge-law.md and edge-law.pdf for the two proof filenames below and change 28 to 29 in the header date. [Ten additional tool excerpts](edge-records.jsonl).
+
+**Original setting.** In this conservative model a mode can grow exponentially from cycle to cycle even if the instantaneous restoring coefficient never changes sign. We obtain two bounds of the same order for the last unstable degree, with different constants. The revision focuses on fluctuations below that leading scale.
 
 ## Reproduction
 
